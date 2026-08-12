@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default Android colors: giữ lại để themes.xml không bị lỗi -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Basic colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Modern light tech theme -->
+    <color name="tech_background_start">#F8FBFF</color>
+    <color name="tech_background_end">#EAF3FF</color>
+
+    <color name="tech_primary">#2563EB</color>
+    <color name="tech_primary_dark">#1E40AF</color>
+    <color name="tech_accent">#00C2FF</color>
+
+    <color name="tech_card">#FFFFFFFF</color>
+    <color name="tech_card_stroke">#D8E8FF</color>
+
+    <color name="tech_text_primary">#0F172A</color>
+    <color name="tech_text_secondary">#64748B</color>
+
+    <color name="tech_button_light">#EFF6FF</color>
+</resources>

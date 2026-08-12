@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Style riêng cho tiêu đề Quick Calc -->
+    <style name="CalcTitleText">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:background">@color/primaryColor</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:padding">50dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Style chung cho các nút -->
+    <style name="CalcButton">
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:backgroundTint">@color/primaryColor</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:minWidth">72dp</item>
+        <item name="android:minHeight">72dp</item>
+        <item name="android:layout_gravity">center</item>
+    </style>
+
+</resources>

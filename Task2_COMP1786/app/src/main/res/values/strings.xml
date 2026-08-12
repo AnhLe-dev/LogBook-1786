@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Image Viewer</string>
+
+    <string name="app_title">Car Gallery</string>
+    <string name="app_subtitle">A clean and modern image viewer</string>
+
+    <string name="image_description">Car gallery image</string>
+
+    <string name="previous_button">Previous</string>
+    <string name="next_button">Next</string>
+
+    <string name="car_1">Car 1</string>
+    <string name="car_2">Car 2</string>
+    <string name="car_3">Car 3</string>
+
+    <string name="current_image_message">Showing:</string>
+    <string name="next_image_message">Moved forward to:</string>
+    <string name="previous_image_message">Moved backward to:</string>
+
+    <string name="image_counter">%1$d / %2$d</string>
+    <string name="default_counter">1 / 3</string>
+</resources>

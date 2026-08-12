@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Lab3_Comp1786</string>
+
+    <string name="profile_title">Profile Details</string>
+    <string name="profile_subtitle">Choose an avatar and enter your information</string>
+
+    <string name="avatar_label">Profile Avatar</string>
+    <string name="avatar_preview">Avatar preview</string>
+    <string name="choose_avatar">Select your avatar</string>
+
+    <string name="name_label">Name</string>
+    <string name="name_hint">Enter your full name</string>
+
+    <string name="dob_label">Date of Birth</string>
+    <string name="dob_hint">Enter your date of birth</string>
+
+    <string name="email_label">Email</string>
+    <string name="email_hint">Enter your email address</string>
+
+    <string name="view_details">View Details</string>
+    <string name="save_details">Save Details</string>
+
+    <string name="details_title">Saved Details</string>
+    <string name="details_subtitle">Your saved contacts will appear here</string>
+</resources>

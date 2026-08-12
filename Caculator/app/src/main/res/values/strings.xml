@@ -1,0 +1,51 @@
+<resources>
+
+    <!-- App -->
+    <string name="app_name">Calculator</string>
+
+    <!-- Input -->
+    <string name="input_hint">Enter Values</string>
+
+    <!-- Buttons -->
+    <string name="btn_backspace">⌫</string>
+    <string name="btn_clear">C</string>
+    <string name="btn_equal">=</string>
+    <string name="btn_add">+</string>
+    <string name="btn_subtract">-</string>
+    <string name="btn_multiply">*</string>
+    <string name="btn_divide">/</string>
+
+    <!-- Numbers -->
+    <string name="number_0">0</string>
+    <string name="number_1">1</string>
+    <string name="number_2">2</string>
+    <string name="number_3">3</string>
+    <string name="number_4">4</string>
+    <string name="number_5">5</string>
+    <string name="number_6">6</string>
+    <string name="number_7">7</string>
+    <string name="number_8">8</string>
+    <string name="number_9">9</string>
+
+    <!-- Tooltips -->
+    <string name="tooltip_number_0">Number 0</string>
+    <string name="tooltip_number_1">Number 1</string>
+    <string name="tooltip_number_2">Number 2</string>
+    <string name="tooltip_number_3">Number 3</string>
+    <string name="tooltip_number_4">Number 4</string>
+    <string name="tooltip_number_5">Number 5</string>
+    <string name="tooltip_number_6">Number 6</string>
+    <string name="tooltip_number_7">Number 7</string>
+    <string name="tooltip_number_8">Number 8</string>
+    <string name="tooltip_number_9">Number 9</string>
+
+    <string name="tooltip_add">+</string>
+    <string name="tooltip_subtract">-</string>
+    <string name="tooltip_multiply">*</string>
+    <string name="tooltip_divide">/</string>
+
+    <string name="tooltip_equal">=</string>
+    <string name="tooltip_clear">Delete All</string>
+    <string name="tooltip_backspace">Delete Last Character</string>
+
+</resources>

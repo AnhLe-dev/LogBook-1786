@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivityTask1">
+
+    <Button
+        android:id="@+id/button17"
+        style="@style/CalcButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="291dp"
+        android:layout_marginTop="22dp"
+        android:layout_marginEnd="335dp"
+        android:layout_marginBottom="18dp"
+        android:text="@string/btn_backspace"
+        android:tooltipText="@string/tooltip_backspace"
+        app:layout_constraintBottom_toTopOf="@+id/gridLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.874"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_input_edit_text"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:layout_marginTop="99dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_input_edit_text">
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="330dp"
+        android:layout_height="340dp"
+        android:layout_margin="20dp"
+        android:columnCount="4"
+        android:padding="6dp"
+        android:rowCount="4"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.49"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.743">
+
+        <Button
+            android:id="@+id/button8"
+            style="@style/CalcButton"
+            android:text="@string/number_7"
+            android:tooltipText="@string/tooltip_number_7" />
+
+        <Button
+            android:id="@+id/button9"
+            style="@style/CalcButton"
+            android:text="@string/number_8"
+            android:tooltipText="@string/tooltip_number_8" />
+
+        <Button
+            android:id="@+id/button10"
+            style="@style/CalcButton"
+            android:text="@string/number_9"
+            android:tooltipText="@string/tooltip_number_9" />
+
+        <Button
+            android:id="@+id/button12"
+            style="@style/CalcButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_divide"
+            android:tooltipText="@string/tooltip_divide" />
+
+        <Button
+            android:id="@+id/button5"
+            style="@style/CalcButton"
+            android:text="@string/number_4"
+            android:tooltipText="@string/tooltip_number_4" />
+
+        <Button
+            android:id="@+id/button6"
+            style="@style/CalcButton"
+            android:text="@string/number_5"
+            android:tooltipText="@string/tooltip_number_5" />
+
+        <Button
+            android:id="@+id/button7"
+            style="@style/CalcButton"
+            android:text="@string/number_6"
+            android:tooltipText="@string/tooltip_number_6" />
+
+        <Button
+            android:id="@+id/button13"
+            style="@style/CalcButton"
+            android:text="@string/btn_multiply"
+            android:tooltipText="@string/tooltip_multiply" />
+
+        <Button
+            android:id="@+id/button2"
+            style="@style/CalcButton"
+            android:text="@string/number_1"
+            android:tooltipText="@string/tooltip_number_1" />
+
+        <Button
+            android:id="@+id/button3"
+            style="@style/CalcButton"
+            android:text="@string/number_2"
+            android:tooltipText="@string/tooltip_number_2" />
+
+        <Button
+            android:id="@+id/button4"
+            style="@style/CalcButton"
+            android:text="@string/number_3"
+            android:tooltipText="@string/tooltip_number_3" />
+
+        <Button
+            android:id="@+id/button14"
+            style="@style/CalcButton"
+            android:text="@string/btn_subtract"
+            android:tooltipText="@string/tooltip_subtract" />
+
+        <Button
+            android:id="@+id/button16"
+            style="@style/CalcButton"
+            android:text="@string/btn_clear"
+            android:tooltipText="@string/tooltip_clear" />
+
+        <Button
+            android:id="@+id/button"
+            style="@style/CalcButton"
+            android:text="@string/number_0"
+            android:tooltipText="@string/tooltip_number_0" />
+
+        <Button
+            android:id="@+id/button11"
+            style="@style/CalcButton"
+            android:text="@string/btn_equal"
+            android:tooltipText="@string/tooltip_equal" />
+
+        <Button
+            android:id="@+id/button15"
+            style="@style/CalcButton"
+            android:text="@string/btn_add"
+            android:tooltipText="@string/tooltip_add" />
+
+    </GridLayout>
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/text_input_edit_text"
+        android:layout_width="393dp"
+        android:layout_height="69dp"
+        android:layout_marginTop="116dp"
+        android:hint="@string/input_hint"
+        app:boxBackgroundMode="outline"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_editor_absoluteX="16dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
